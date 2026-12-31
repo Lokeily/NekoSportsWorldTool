@@ -2,13 +2,19 @@
 
 # NekoSportsWorldTool
 
-![Release](https://img.shields.io/github/v/release/YanamiNeko/NekoSportsWorldTool)
-![Build](https://github.com/YanamiNeko/NekoSportsWorldTool/actions/workflows/release.yml/badge.svg)
+![上游 Release](https://img.shields.io/github/v/release/YanamiNeko/NekoSportsWorldTool)
+![上游 Build](https://github.com/YanamiNeko/NekoSportsWorldTool/actions/workflows/release.yml/badge.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue)
 
 运动世界校园版全协议自动化工具，纯 Rust 单文件，GUI / CLI 双模式。
 
-> ⚠️ 仅供学习研究，请勿用于违反学校规定的场景，后果自负。
+> ⚠️ 仅供经过授权的学习研究。请使用学校认可的正式运动记录方式，不得伪造运动成绩、绕过校园规则或人机验证、提交非真实记录。上方 Release、Build 徽章显示的是原作者上游仓库状态，不代表本分支已通过构建或安全审核。
+
+## 安全与隐私
+
+- 本项目将“记住密码”保存的账号和密码以普通 JSON 写入 `config.json`，并将会话令牌及个人资料保存在 `session.json`。桌面端通常位于可执行文件目录，Android 端使用应用私有目录。这些文件不是密码保险库。
+- 不要在命令行、终端历史、定时任务、截图、日志、共享目录或打包产物中保存或传递真实账号、密码、令牌和设备身份。不要在共享设备上启用记住密码。若不慎上传，删除文件不能撤回过去的 Git 提交；应立即更改密码、使泄露会话失效，并处理历史泄露。
+- 仅使用明确可信且经过校验的安装包；杀毒软件告警不一定是误报，不要仅根据本项目说明关闭保护或加入白名单。
 
 ## 功能
 
@@ -60,7 +66,7 @@ NekoSportsWorldTool help                                 # 全部命令
 - **检查更新失败**：更新仅直连 GitHub，网络不通时到 [Release](https://github.com/YanamiNeko/NekoSportsWorldTool/releases) 手动下载
 - **手动更新方式**：Windows 下载新的 `nekosportsworldtool.exe` 后退出软件，用新文件替换旧文件；请保留 `config.json`、`identity.json`、`points_cache.json` 等配置文件，不要删除或修改。
 - **人机验证失败**：自动重试 3 轮，仍失败大概率是网络波动，稍后再试
-- **杀软误报**：未签名编译产物可能被误报，自行判断后加白
+- **安全软件告警**：停止运行并核查来源、签名和哈希，不能确认安全时不要安装或放行。
 
 ## 构建
 

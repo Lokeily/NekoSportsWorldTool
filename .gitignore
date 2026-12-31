@@ -3,13 +3,13 @@ Cargo.lock.bak
 nekosportsworldtool.log*
 *.log.old
 
-# 运行时数据（含会话/凭据，禁止入库）
-/session.json
-/config.json
-/identity.json
-/points_cache.json
-/semester_result.json
-/rank_result.json
+# 运行时数据（含会话/凭据，禁止入库；同时覆盖便携版子目录）
+session.json
+config.json
+identity.json
+points_cache.json
+semester_result.json
+rank_result.json
 /.idea/
 docs/_preview.png
 /docs
@@ -38,3 +38,13 @@ docs/_preview.png
 # 自动更新替换残留
 *.exe.old
 *.exe.new
+
+# 本地环境变量文件、签名材料和私密备份
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+config.json.bak
+session.json.bak
+identity.json.bak
