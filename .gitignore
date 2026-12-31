@@ -8,16 +8,17 @@ session.json
 config.json
 identity.json
 points_cache.json
+fence_cache.json
 semester_result.json
 rank_result.json
 /.idea/
 docs/_preview.png
 /docs
 /fixtures
-/ai_sports.json
-/obs_*.json
-/rec_all.tmp
-/msg.txt
+ai_sports.json
+obs_*.json
+rec_all.tmp
+msg.txt
 /.superpowers/
 /android/build/
 /android/.signing/
@@ -48,3 +49,5 @@ docs/_preview.png
 config.json.bak
 session.json.bak
 identity.json.bak
+points_cache.json.bak
+fence_cache.json.bak
